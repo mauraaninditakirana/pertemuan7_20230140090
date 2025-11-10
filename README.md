@@ -1,6 +1,10 @@
 Tampilan 
 
-<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/b4b875d0-755e-4e49-9953-9ddf5552488e" />
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/777b4b12-071e-4adf-ab25-d96294fc9afa" />
+
+Database
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/1c367b38-23a1-4bcc-b391-6c49c643d99f" />
 
 POST
 
